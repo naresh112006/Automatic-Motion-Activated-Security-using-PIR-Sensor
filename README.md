@@ -60,10 +60,31 @@ Step 7: Save Your Work
 
 
 # Code:
-
+    const int PIR_Pin = 12;
+    const int LED_Pin = 13;
+    void setup(){
+    	pinMode(PIR_Pin , INPUT);
+      	pinMode(LED_Pin , OUTPUT);
+      	Serial.begin(9600);
+    }
+    void loop(){
+    	int motion = digitalRead(PIR_Pin);
+      if(motion == 1){
+      	digitalWrite(LED_Pin , HIGH);
+        Serial.println("Motion detected");
+      }
+      else{
+      	digitalWrite(LED_Pin , LOW);
+        Serial.println("Motion not detected");
+      }
+    }
 
 
 # Output:
+
+<img width="571" height="554" alt="image" src="https://github.com/user-attachments/assets/b452a849-ca8a-4d84-92f6-7b1d9adb98a1" />
+
+<img width="535" height="738" alt="image" src="https://github.com/user-attachments/assets/5fa14e97-0b94-423a-9550-3c1218fc01e5" />
 
 
 
