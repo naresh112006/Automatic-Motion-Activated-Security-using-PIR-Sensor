@@ -60,31 +60,32 @@ Step 7: Save Your Work
 
 
 # Code:
-    const int PIR_Pin = 12;
-    const int LED_Pin = 13;
-    void setup(){
-    	pinMode(PIR_Pin , INPUT);
-      	pinMode(LED_Pin , OUTPUT);
-      	Serial.begin(9600);
-    }
-    void loop(){
-    	int motion = digitalRead(PIR_Pin);
-      if(motion == 1){
-      	digitalWrite(LED_Pin , HIGH);
-        Serial.println("Motion detected");
-      }
-      else{
-      	digitalWrite(LED_Pin , LOW);
-        Serial.println("Motion not detected");
-      }
-    }
+```
+   int pirPin = A5;
+int ledPin = 13;
+void setup() {
+  pinMode(pirPin, INPUT);
+  pinMode(ledPin, OUTPUT);
+}
+void loop() {
+  int motion = digitalRead(pirPin);
+  if (motion == HIGH) {
+    digitalWrite(ledPin, HIGH);
+    delay(500);
+    digitalWrite(ledPin, LOW);
+    delay(500);
+  } else {
+    digitalWrite(ledPin, LOW);
+  }
+}
 
-
+```
 # Output:
 
-<img width="571" height="554" alt="image" src="https://github.com/user-attachments/assets/b452a849-ca8a-4d84-92f6-7b1d9adb98a1" />
+<img width="1735" height="906" alt="Tinkercad PIR Motion Detection Circuit" src="https://github.com/user-attachments/assets/aa3a1c94-94e6-45ea-996f-c180ed6ef217" />
 
-<img width="535" height="738" alt="image" src="https://github.com/user-attachments/assets/5fa14e97-0b94-423a-9550-3c1218fc01e5" />
+
+<img width="960" height="1280" alt="WhatsApp Image 2026-12-09 at 5 39 38 PM" src="https://github.com/user-attachments/assets/98dab266-df88-413c-a25d-829353318dfc" />
 
 
 
