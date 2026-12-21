@@ -82,7 +82,7 @@ void loop() {
 ```
 # Output:
 
-<img width="1735" height="906" alt="Tinkercad PIR Motion Detection Circuit" src="https://github.com/user-attachments/assets/aa3a1c94-94e6-45ea-996f-c180ed6ef217" />
+<img width="797" height="490" alt="Screenshot 2026-12-09 181243" src="https://github.com/user-attachments/assets/d680ed86-dc75-4908-9247-c1e5a6870b9f" />
 
 
 <img width="960" height="1280" alt="WhatsApp Image 2026-12-09 at 5 39 38 PM" src="https://github.com/user-attachments/assets/98dab266-df88-413c-a25d-829353318dfc" />
